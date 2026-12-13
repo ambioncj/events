@@ -1,4 +1,403 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>ambioncj events</title>
-<meta http-equiv="refresh" content="0;url=https://events.ambioncj.com/?ref=ig"><link rel="canonical" href="https://events.ambioncj.com/?ref=ig">
-<script>location.replace("https://events.ambioncj.com/?ref=ig");</script></head>
-<body style="background:#0B0B0C;color:#EDEDEF;font:16px system-ui;padding:24px"><a style="color:#fff" href="https://events.ambioncj.com/?ref=ig">Continue</a></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<script>history.replaceState(null,"","/?ref=ig"+location.hash)</script>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wedding and event films by CJ Ambion</title>
+<meta name="claude:search" content="A short sales page for a wedding and event videographer in the Greater Seattle Area. It opens on a muted showreel, then shows recent films as tall cover cards, a few lines about the filmmaker, a short FAQ and a button to book a free intro call. Black and white with a disco ball mark, like a videographer's booking page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Christian Josh (CJ) Ambion films weddings and events in the Greater Seattle Area. Watch the work, then book a free intro call.">
+<meta property="og:title" content="Wedding and event films by CJ Ambion">
+<meta property="og:description" content="Weddings, parties and the people at them, filmed by Christian Josh (CJ) Ambion. Greater Seattle Area. Book a free intro call.">
+<meta property="og:url" content="https://events.ambioncj.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ambioncj">
+<meta property="og:image" content="https://events.ambioncj.com/assets/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://events.ambioncj.com/">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/dm-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE  occasion: a filmmaker's booking page, quiet and confident, the work does the talking
+   IDEA   the night room of ambioncj.com: lights down, the reel plays, then the house lights come up for the questions
+   PICTURE a full-bleed muted showreel, then tall phone-shaped film covers like a contact sheet
+   COLOUR night #0B0B0C and paper #ECEBE7 from the portfolio, chrome buttons, nothing else
+   TYPE   Schibsted Grotesk 900 for the hook, DM Serif Display italic for the soft words, Schibsted 400 to read
+   LAYOUT laptop: reel fills the first screen with the title bottom-left; films in a row; about = photo + text; FAQ two columns. Phone: everything stacks, reel still fills the first screen */
+@font-face { font-family: "Schibsted Grotesk"; src: url("/assets/schibsted-grotesk.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "DM Serif Display"; src: url("/assets/dm-serif-italic.woff2") format("woff2"); font-style: italic; font-weight: 400; font-display: swap; }
+:root { color-scheme: dark; --night: #0B0B0C; --paper: #ECEBE7; --ink: #141416; --soft: #A7A7AD; --rim: linear-gradient(180deg, #ffffff, #8d8d95 45%, #f2f2f5 60%, #7c7c84); --padL: max(5vw, 16px, env(safe-area-inset-left, 0px)); --padR: max(5vw, 16px, env(safe-area-inset-right, 0px)); }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--night); color: #EDEDEF; font: 400 17px/1.55 "Schibsted Grotesk", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+img, video { display: block; max-width: 100%; height: auto; }
+a { color: inherit; -webkit-tap-highlight-color: transparent; }
+button { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 6px; }
+.serif { font-family: "DM Serif Display", Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -.02em; }
+.band { padding-block: clamp(56px, 8vw, 120px); padding-left: var(--padL); padding-right: var(--padR); }
+.wrap { max-width: 1240px; margin: 0 auto; }
+h2 { margin: 0 0 12px; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.02; letter-spacing: -.03em; }
+.lead { margin: 0; max-width: 56ch; color: var(--soft); }
+
+/* top bar */
+.bar { position: fixed; z-index: 20; top: 0; left: 0; right: 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: max(14px, env(safe-area-inset-top, 0px)) var(--padR) 14px var(--padL); color: #fff; font-size: 15px; transition: background-color .4s ease; }
+.bar.solid { background: color-mix(in srgb, var(--night) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.brand { display: flex; align-items: center; gap: 9px; font-weight: 700; text-decoration: none; }
+.brand img { width: 26px; height: 26px; }
+.brand span { opacity: .6; font-weight: 400; }
+.bar nav { display: flex; align-items: center; gap: 20px; }
+.bar nav a { text-decoration: none; }
+.bar nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* chrome buttons, same as the portfolio */
+.btns { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn { position: relative; overflow: hidden; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border-radius: 999px; font-weight: 700; text-decoration: none; color: var(--night); background: linear-gradient(#F4F4F5, #F4F4F5) padding-box, var(--rim) border-box; border: 2px solid transparent; transition: transform .25s cubic-bezier(.2,.8,.2,1); cursor: pointer; font-size: 16px; }
+.btn::after { content: ""; position: absolute; z-index: -1; top: -20%; bottom: -20%; width: 40%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.7), transparent); transform: skewX(-18deg); transition: left .7s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn:hover::after { left: 120%; }
+.btn.ghost { color: #fff; background: linear-gradient(var(--night), var(--night)) padding-box, var(--rim) border-box; }
+.btn.sm { min-height: 40px; padding: 0 18px; font-size: 15px; }
+.paper .btn { color: var(--paper); background: linear-gradient(var(--ink), var(--ink)) padding-box, var(--rim) border-box; }
+
+/* hero: the reel */
+.hero { position: relative; min-height: 100vh; min-height: 100svh; display: grid; align-content: end; overflow: hidden; isolation: isolate; padding: 120px var(--padR) clamp(36px, 6vh, 72px) var(--padL); }
+.reel { position: absolute; inset: 0; z-index: -2; background: var(--night); }
+.reel video { width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(11,11,12,.7), rgba(11,11,12,0) 60%), linear-gradient(180deg, rgba(11,11,12,.5), rgba(11,11,12,.1) 30%, rgba(11,11,12,.85) 90%); }
+.hero h1 { margin: 0; font-size: clamp(46px, min(8.6vw, 13vh), 140px); line-height: .92; letter-spacing: -.05em; font-weight: 900; max-width: 12ch; }
+.hero h1 .serif { display: block; font-weight: 400; letter-spacing: -.03em; }
+.hero p { margin: 18px 0 0; max-width: 44ch; font-size: clamp(17px, 1.4vw, 20px); color: #D9D9DD; }
+.hero .btns { margin-top: 26px; }
+.where { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px; font-size: 15px; color: #D9D9DD; }
+.where img { width: 20px; height: 20px; }
+
+/* work */
+.feature { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: center; margin-top: 40px; }
+.feature .pair { max-width: 300px; }
+.cover { position: relative; display: block; text-decoration: none; border-radius: 16px; overflow: hidden; background: #1a1a1d; }
+.cover img { width: 100%; aspect-ratio: 9/16; object-fit: cover; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.cover:hover img { transform: scale(1.03); }
+.cover figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 14px 12px; background: linear-gradient(transparent, rgba(0,0,0,.85)); font-size: 15px; }
+.cover figcaption b { display: block; font-size: 17px; }
+.cover figcaption span { color: var(--soft); }
+.feature h3 { margin: 0 0 10px; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.04; }
+.feature p { margin: 0 0 14px; color: #D0D0D4; }
+.feature ul { margin: 0 0 22px; padding: 0; list-style: none; border-top: 1px solid #2A2A2E; }
+.feature li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #2A2A2E; font-size: 15px; }
+.feature li span:first-child { color: var(--soft); }
+.rowhead { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin: clamp(56px, 7vw, 96px) 0 18px; }
+.rowhead h3 { margin: 0; font-size: clamp(26px, 2.6vw, 34px); }
+.rowhead p { margin: 0; color: var(--soft); font-size: 15px; }
+.arrows { display: flex; gap: 8px; }
+.arrows button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3A3A3F; background: none; color: #fff; font-size: 18px; cursor: pointer; }
+.arrows button:hover { background: #1F1F22; }
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(170px, 19vw, 240px); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; scrollbar-width: thin; }
+.strip > * { scroll-snap-align: start; }
+
+/* photo sneak peek */
+.peek { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.peek .print { position: relative; justify-self: center; width: min(100%, 380px); padding: 14px 14px 56px; background: #F4F3EF; border-radius: 6px; transform: rotate(-3deg); box-shadow: 0 30px 60px -20px rgba(0,0,0,.7); }
+.peek .print img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 2px; }
+.peek .print figcaption { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; color: #141416; font-size: 22px; }
+.peek .tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; border: 1px solid #3A3A3F; font-size: 14px; color: #D9D9DD; margin: 0 0 18px; }
+.peek .tag i { width: 8px; height: 8px; border-radius: 50%; background: #fff; }
+.peek h2 { margin-bottom: 14px; }
+.peek p { margin: 0 0 14px; max-width: 48ch; color: #D0D0D4; }
+.peek .btns { margin-top: 22px; }
+
+/* about: house lights up */
+.paper { background: var(--paper); color: var(--ink); }
+.paper .lead { color: #55555B; }
+.about { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.about img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 20px; }
+.about p { margin: 0 0 14px; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; max-width: 52ch; }
+.about .kicker { font-size: clamp(30px, 3.2vw, 44px); line-height: 1.08; margin-bottom: 20px; }
+.about .small { font-size: 16px; color: #55555B; }
+
+/* faq */
+.faq { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 80px); }
+.faq details { border-top: 1px solid #C9C8C3; }
+.faq details:last-child { border-bottom: 1px solid #C9C8C3; }
+.faq summary { list-style: none; display: flex; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 19px; font-weight: 700; cursor: pointer; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-weight: 400; font-size: 24px; line-height: 1; transition: transform .3s ease; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { margin: 0 0 20px; max-width: 60ch; color: #3A3A3F; }
+
+/* booking */
+.book { text-align: center; }
+.book { position: relative; overflow: hidden; padding-top: clamp(150px, 16vw, 220px); }
+.book .orb { position: relative; width: clamp(150px, 18vw, 230px); aspect-ratio: 1; margin: 0 auto 26px; }
+.book .orb::before { content: ""; position: absolute; left: 50%; bottom: 97%; width: 2px; height: 400px; margin-left: -1px; background: linear-gradient(to top, #8a8a90, transparent); }
+.book .orb::after { content: ""; position: absolute; z-index: -1; inset: -30%; border-radius: 50%; background: radial-gradient(circle, rgba(255,248,226,.32), rgba(255,248,226,0) 62%); }
+.book .orb img, .book .orb canvas { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity .8s ease; }
+.book .orb canvas { opacity: 0; }
+.book .orb.ready canvas { opacity: 1; }
+.book .orb.ready img { opacity: 0; }
+.sparks { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.sparks i { position: absolute; width: 6px; height: 6px; border-radius: 2px; background: #fff; box-shadow: 0 0 14px 2px rgba(255,255,255,.7); opacity: 0; animation: glint 4s ease-in-out infinite; }
+@keyframes glint { 50% { opacity: var(--o, .6); } }
+.book > :not(.sparks) { position: relative; z-index: 1; }
+.book h2 { font-size: clamp(44px, 7vw, 96px); letter-spacing: -.045em; font-weight: 900; }
+.book h2 .serif { font-weight: 400; }
+.book .lead { margin: 0 auto 28px; }
+.book .btns { justify-content: center; }
+.mail { margin-top: 18px; color: var(--soft); font-size: 15px; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 28px var(--padR) max(28px, env(safe-area-inset-bottom, 0px)) var(--padL); border-top: 1px solid #222226; font-size: 15px; color: var(--soft); }
+footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+
+@media (max-width: 860px) {
+  .feature, .about, .faq { grid-template-columns: minmax(0, 1fr); }
+  .about img { max-width: 420px; aspect-ratio: 1; }
+  .feature .pair { max-width: 240px; }
+}
+@media (max-width: 600px) {
+  .hide-s { display: none; }
+  .show-s { display: inline; }
+        .rowhead .arrows { display: none; }
+  .strip { grid-auto-columns: 62vw; }
+}
+.dock { display: none; }
+.show-s { display: none; }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .bar { padding-top: max(10px, env(safe-area-inset-top, 0px)); padding-bottom: 10px; }
+  .bar .btn.sm { display: none; }
+  .hero { padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)); }
+  .hero h1 { font-size: clamp(48px, 15vw, 72px); }
+  .hero p { font-size: 17px; }
+  .hero .btns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .hero .btn { width: 100%; padding: 0 14px; }
+  .where { font-size: 14px; margin-bottom: 12px; }
+  .band { padding-block: 56px; }
+  .strip { margin-left: calc(-1 * var(--padL)); margin-right: calc(-1 * var(--padR)); padding-left: var(--padL); padding-right: var(--padR); scroll-padding-left: var(--padL); scrollbar-width: none; }
+  .strip::-webkit-scrollbar { display: none; }
+  .feature { gap: 20px; }
+  .peek { grid-template-columns: minmax(0, 1fr); }
+  .peek .print { width: 78%; }
+  .feature .pair { max-width: none; width: 62vw; }
+  .about img { max-width: none; aspect-ratio: 4/5; }
+  .faq summary { font-size: 17px; padding: 18px 0; }
+  .book { padding-top: 130px; padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
+  .book .btn { width: 100%; max-width: 360px; }
+  footer { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  .dock { display: flex; position: fixed; z-index: 25; left: 0; right: 0; bottom: 0; gap: 10px; align-items: center; padding: 10px var(--padR) calc(10px + env(safe-area-inset-bottom, 0px)) var(--padL); background: color-mix(in srgb, var(--night) 90%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-top: 1px solid #222226; transform: translateY(110%); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+  .dock.show { transform: none; }
+  .dock span { flex: 1; font-size: 14px; color: var(--soft); line-height: 1.3; }
+  .dock span b { display: block; color: #fff; font-size: 15px; }
+  .dock .btn { min-height: 46px; padding: 0 22px; }
+}
+@media (hover: none) { .cover:hover img, .btn:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { </style>
+</head>
+<body>
+<header class="bar" id="bar">
+  <a class="brand" href="#top"><img src="/assets/orb-96.png" alt="" width="26" height="26">ambioncj <span>events</span></a>
+  <nav aria-label="Sections"><a class="hide-s" href="#work">Work</a><a class="hide-s" href="#photos">Photos</a><a class="hide-s" href="#about">About</a><a class="hide-s" href="#faq">FAQ</a><a class="btn sm book-link" data-goatcounter-click="ev-cta-book-nav" href="#book">Let's talk</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Showreel">
+    <div class="reel" id="reel">
+      <video id="reel-video" autoplay muted loop playsinline preload="auto" aria-label="Showreel: a backyard party, a formal party, a mirror room, a theme park"></video>
+        </div>
+    <p class="where"><img src="/assets/orb-96.png" alt="" width="20" height="20">Greater Seattle Area<span class="hide-s">, and wherever you're celebrating</span><span class="show-s"> and beyond</span></p>
+    <h1>Your day, <span class="serif">on film.</span></h1>
+    <p>I'm Christian Josh Ambion, a filmmaker. I film weddings, parties and the people in them, then cut it into something you'll want to watch every year.</p>
+    <div class="btns"><a class="btn book-link" data-goatcounter-click="ev-cta-book-hero" href="#book">Let's talk</a><a class="btn ghost" href="#work">See the work</a></div>
+  </section>
+
+  <section class="band" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <h2 id="work-h">The work</h2>
+      <p class="lead">A wedding in Spain, a year of monthly vlogs, and the little films in between.</p>
+      <div class="feature">
+        <div class="pair" id="feature-covers"></div>
+        <div>
+          <h3 class="serif">April &amp; Tory, Blanes, Spain</h3>
+          <p>A post-wedding film and a black-and-white backdrop slideshow, made for a celebration on the Costa Brava.</p>
+          <ul><li><span>What I made</span><span>Wedding film, B&amp;W slideshow</span></li><li><span>Where</span><span>Blanes, Spain</span></li></ul>
+          <div class="btns"><a class="btn" data-goatcounter-click="ev-film-april-tory" href="https://www.instagram.com/p/Da5SPiXuQxg/" target="_blank" rel="noopener">Watch the film</a></div>
+        </div>
+      </div>
+
+      <div class="rowhead"><div><h3 class="serif">The vlog and other films</h3><p>Shot and edited by me, posted on <a href="https://www.instagram.com/ambioncj/" target="_blank" rel="noopener" data-goatcounter-click="ev-ig-profile-work">@ambioncj</a>.</p></div>
+        <div class="arrows"><button type="button" id="prev" aria-label="Previous films">&larr;</button><button type="button" id="next" aria-label="Next films">&rarr;</button></div></div>
+      <div class="strip" id="strip" tabindex="0" aria-label="Films, scroll sideways"></div>
+    </div>
+  </section>
+
+  <section class="band" id="photos" aria-labelledby="photos-h" style="padding-top:0">
+    <div class="wrap peek">
+      <figure class="print" style="margin:0"><picture><source srcset="/assets/lens-portrait.webp" type="image/webp"><img src="/assets/lens-portrait.jpg" alt="Portrait session overlooking downtown Seattle, shot by CJ" width="700" height="1050" loading="lazy"></picture><figcaption class="serif">shot by me, as Lens</figcaption></figure>
+      <div>
+        <p class="tag"><i aria-hidden="true"></i>Sneak peek</p>
+        <h2 id="photos-h" class="serif">Photos are coming back.</h2>
+        <p>Before the films, I shot portraits and events under the name Lens. I'm picking the camera back up for stills.</p>
+        <p>Want photos of your day too? Ask on your intro call.</p>
+        <div class="btns"><a class="btn ghost" data-goatcounter-click="ev-cta-photos" href="#book">Ask about photos</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band paper" id="about" aria-labelledby="about-h">
+    <div class="wrap about">
+      <picture><source srcset="/assets/cj-sunset.webp" type="image/webp"><img src="/assets/cj-sunset.jpg" alt="CJ smiling in a black shirt and silver tie at sunset" width="900" height="1125" loading="lazy"></picture>
+      <div>
+        <h2 id="about-h" class="kicker serif">Hi, I'm CJ.</h2>
+        <p>I'm a storyteller who happens to carry a camera. I make a vlog every month, a series of short films I call postcards, and films for the people I love, like April and Tory's wedding in Spain.</p>
+        <p>On your day I stay out of the way and catch what you'll miss: the laugh before the vows, the speech that went sideways, the last song.</p>
+        <p class="small">Also behind the camera for brands like Aloe.com and Zeacon. More at <a href="https://ambioncj.com" data-goatcounter-click="ev-portfolio-about">ambioncj.com</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band paper" id="faq" aria-labelledby="faq-h" style="padding-top:0">
+    <div class="wrap faq">
+      <div><h2 id="faq-h" class="serif">Good questions</h2><p class="lead">Ask me anything else on the call.</p></div>
+      <div id="faq-list">
+        <details><summary>What kind of events do you film?</summary><p>Weddings, engagements, birthdays, parties and small private events. If people are celebrating, I'd like to hear about it.</p></details>
+        <details><summary>Where are you based? Do you travel?</summary><p>I'm in the Greater Seattle Area. I travel too: April and Tory's wedding was in Blanes, Spain.</p></details>
+        <details><summary>How much does it cost?</summary><p>Every event is different, so there are no fixed packages. Tell me about your day on a free intro call and I'll put together a quote that fits.</p></details>
+        <details><summary>What do I get at the end?</summary><p>A finished film of your day, usually 1 to 4 minutes, cut to music. You also get every bit of unedited footage in one package, including the full speeches, so nothing is lost.</p></details>
+        <details><summary>Do you take photos too?</summary><p>Photos are coming back. I shot portraits and events as Lens for years, and I'm bringing it back. Ask about adding photos on your intro call.</p></details>
+        <details><summary>How do I book you?</summary><p>Pick a time for a free intro call below. We talk through the day, I send a quote and a contract, and your date is held once the contract is signed and the retainer is paid.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band book" id="book" aria-labelledby="book-h">
+    <div class="sparks" aria-hidden="true"></div>
+    <div class="orb" id="orb" aria-hidden="true"><img src="/assets/orb-192.png" alt="" width="192" height="192"><canvas></canvas></div>
+    <h2 id="book-h">Let's <span class="serif">talk.</span></h2>
+    <p class="lead">A free 20-minute intro call. Tell me the date, the place and the people, and we'll see if I'm the right fit.</p>
+    <div class="btns"><a class="btn" id="book-btn" data-goatcounter-click="ev-cta-book-final" href="mailto:cjambion@gmail.com?subject=Filming%20my%20event">Book a free call</a></div>
+    <p class="mail">Or email me at <a href="mailto:cjambion@gmail.com?subject=Filming%20my%20event" data-goatcounter-click="ev-cta-email">cjambion@gmail.com</a></p>
+  </section>
+</main>
+
+<div class="dock" id="dock" aria-hidden="true"><span><b>Have a date coming up?</b>Free 20-minute intro call</span><a class="btn book-link" data-goatcounter-click="ev-cta-book-dock" href="#book" tabindex="-1">Let's talk</a></div>
+
+<footer>
+  <span>Christian Josh (CJ) Ambion, Greater Seattle Area</span>
+  <nav><a href="https://www.instagram.com/ambioncj/" target="_blank" rel="noopener" data-goatcounter-click="ev-ig-profile-footer">Instagram</a><a href="https://ambioncj.com" data-goatcounter-click="ev-portfolio-footer">Portfolio</a><a href="mailto:cjambion@gmail.com" data-goatcounter-click="ev-cta-email-footer">Email</a></nav>
+</footer>
+
+<script>
+{
+  // Paste the Calendly / Google Calendar booking link here; until then every "Let's talk" falls back to email.
+  const BOOKING_URL = "";
+  const IG = "https://www.instagram.com/p/";
+  const films = [
+    { id: "DZDQw9oONcc", img: "vlog-mar-apr", t: "The Vlog", s: "March & April 2026" },
+    { id: "DZfi9i6OsRX", img: "vlog-may", t: "The Vlog", s: "May 2026" },
+    { id: "DbQrjJRu4AQ", img: "vlog-jun", t: "The Vlog", s: "June 2026" },
+    { id: "DbvxndIhiFX", img: "vlog-jul", t: "The Vlog", s: "July 2026" },
+    { id: "Dd1rYtHONd_", img: "vlog-aug", t: "The Vlog", s: "August 2026" },
+    { id: "DblKaeShE1t", img: "postcards", t: "Moving postcards", s: "A short film series" },
+    { id: "DOWA0tmDhyE", img: "toronto", t: "Toronto", s: "Trip film, 2025" }
+  ];
+  const esc = v => String(v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const card = f => `<a class="cover" href="${IG + f.id}/" target="_blank" rel="noopener" data-goatcounter-click="ev-film-${esc(f.img)}"><figure style="margin:0"><img src="/assets/cover-${esc(f.img)}.webp" alt="${esc(f.t)}, ${esc(f.s)}" width="360" height="640" loading="lazy"><figcaption><b>${esc(f.t)}</b><span>${esc(f.s)}</span></figcaption></figure></a>`;
+  document.getElementById("strip").innerHTML = films.map(card).join("");
+  document.getElementById("feature-covers").innerHTML =
+    card({ id: "Da5SPiXuQxg", img: "april-tory", t: "April & Tory", s: "Wedding film" });
+
+  // reel: landscape cut on wide screens, portrait cut on phones
+  const rv = document.getElementById("reel-video");
+  const tall = matchMedia("(max-aspect-ratio: 4/5)").matches;
+  rv.poster = tall ? "/assets/reel-poster-portrait.jpg" : "/assets/reel-poster.jpg";
+  const saveData = navigator.connection && navigator.connection.saveData;
+  // start the reel once the page itself has loaded, so text, fonts and the poster get the connection first
+  const startReel = () => { if (!saveData) rv.src = tall ? "/assets/reel-portrait.mp4" : "/assets/reel.mp4"; };
+  if (document.readyState === "complete") startReel(); else addEventListener("load", startReel, { once: true });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { rv.removeAttribute("autoplay"); rv.pause(); }
+
+  // booking links
+  if (BOOKING_URL) document.querySelectorAll("#book-btn").forEach(a => { a.href = BOOKING_URL; a.target = "_blank"; a.rel = "noopener"; });
+
+  // carousel buttons and keys
+  const strip = document.getElementById("strip");
+  const step = d => strip.scrollBy({ left: d * strip.clientWidth * .8, behavior: "smooth" });
+  document.getElementById("prev").addEventListener("click", () => step(-1));
+  document.getElementById("next").addEventListener("click", () => step(1));
+  strip.addEventListener("keydown", e => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+
+  // top bar turns solid after the reel
+  const bar = document.getElementById("bar");
+  const dock = document.getElementById("dock"), bookSec = document.getElementById("book");
+  const onScroll = () => {
+    bar.classList.toggle("solid", scrollY > innerHeight * .6);
+    const r = bookSec.getBoundingClientRect(), show = scrollY > innerHeight * .8 && r.top > innerHeight * .9;
+    dock.classList.toggle("show", show); dock.setAttribute("aria-hidden", show ? "false" : "true"); dock.querySelector("a").tabIndex = show ? 0 : -1;
+  };
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+  // the disco ball from the ambioncj.com hero, hung over the booking section
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const sp = document.querySelector(".sparks"); let sd = 11; const rnd = () => (sd = sd * 16807 % 2147483647) / 2147483647;
+  sp.innerHTML = Array.from({ length: 22 }, () => `<i style="left:${(rnd() * 96).toFixed(1)}%;top:${(rnd() * 90).toFixed(1)}%;--o:${(.25 + rnd() * .6).toFixed(2)};animation-delay:${(rnd() * 4).toFixed(2)}s;transform:rotate(${Math.round(rnd() * 90)}deg) scale(${(.6 + rnd() * .9).toFixed(2)})"></i>`).join("");
+  const orb = document.getElementById("orb");
+  const logo = new Image(); logo.src = "/assets/orb-192.png";
+  let mx = .3, my = -.3;
+  addEventListener("pointermove", e => { mx = e.clientX / innerWidth * 2 - 1; my = e.clientY / innerHeight * 2 - 1; }, { passive: true });
+  function makeBall(T, rows) {
+    const c = document.createElement("canvas"); c.width = c.height = 128; const x = c.getContext("2d"); x.drawImage(logo, 0, 0, 128, 128); const px = x.getImageData(0, 0, 128, 128).data;
+    const lum = (u, v) => { const i = (Math.min(127, Math.floor(v * 128)) * 128 + Math.min(127, Math.floor(u * 128))) * 4; return (px[i] + px[i + 1] + px[i + 2]) / 765; };
+    const tiles = []; for (let i = 0; i < rows; i++) { const phi = (i + .5) / rows * Math.PI, n = Math.max(6, Math.round(rows * 2 * Math.sin(phi))); for (let j = 0; j < n; j++) tiles.push([phi, (j + (i % 2) * .5) / n * Math.PI * 2]); }
+    let seed = 7; const r = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const Rad = 1.6, s = Math.PI * Rad / rows * .92;
+    const mesh = new T.InstancedMesh(new T.PlaneGeometry(1, 1), new T.MeshPhongMaterial({ color: 0xffffff, specular: 0xffffff, shininess: 140 }), tiles.length);
+    const o = new T.Object3D(), col = new T.Color();
+    tiles.forEach((t, k) => { const p = t[0], th = t[1]; o.position.set(Rad * Math.sin(p) * Math.cos(th), Rad * Math.cos(p), Rad * Math.sin(p) * Math.sin(th)); o.lookAt(o.position.x * 2, o.position.y * 2, o.position.z * 2); o.rotateX((r() - .5) * .14); o.rotateY((r() - .5) * .14); o.scale.set(s, s * (.9 + r() * .1), 1); o.updateMatrix(); mesh.setMatrixAt(k, o.matrix);
+      let g = .06 + .9 * lum(.12 + .76 * (th / (Math.PI * 2)), .12 + .76 * (p / Math.PI)); g *= .85 + r() * .3; col.setRGB(g, g, g); mesh.setColorAt(k, col); });
+    const core = new T.Mesh(new T.SphereGeometry(Rad * .975, 40, 40), new T.MeshBasicMaterial({ color: 0x0b0b0c }));
+    const ball = new T.Group(); ball.add(core); ball.add(mesh); ball.rotation.x = .28; return ball;
+  }
+  function startBall() {
+    const T = window.THREE; if (!T) return;
+    try {
+      const cv = orb.querySelector("canvas"), size = 260;
+      const renderer = new T.WebGLRenderer({ canvas: cv, alpha: true, antialias: true }); renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1)); renderer.setSize(size, size, false);
+      const scene = new T.Scene(), cam = new T.PerspectiveCamera(28, 1, .1, 50); cam.position.set(0, 0, 7.4);
+      const ball = makeBall(T, innerWidth < 600 ? 24 : 30); scene.add(ball);
+      scene.add(new T.AmbientLight(0xffffff, .5)); const key = new T.DirectionalLight(0xffffff, .85); key.position.set(3, 3, 5); scene.add(key);
+      const p1 = new T.PointLight(0xffffff, 1.4, 20), p2 = new T.PointLight(0xffffff, .9, 20); scene.add(p1); scene.add(p2);
+      let on = false, last = 0; const t0 = performance.now();
+      new IntersectionObserver(es => { on = es[0].isIntersecting; }).observe(orb);
+      (function loop(now) { requestAnimationFrame(loop); if (!on || now - last < 33) return; last = now; const t = (now - t0) / 1000;
+        ball.rotation.y = reduce ? .6 : t * .22; key.position.set(mx * 8, -my * 8 + 2, 5);
+        p1.position.set(Math.cos(t * .7) * 4, 2.5, Math.sin(t * .7) * 4 + 2); p2.position.set(Math.cos(t * .5 + 2) * -4, -1.5, Math.sin(t * .5 + 2) * 4 + 2);
+        renderer.render(scene, cam); if (!orb.classList.contains("ready")) orb.classList.add("ready"); })(t0);
+    } catch (e) {}
+  }
+  const ballObs = new IntersectionObserver(es => { if (es[0].isIntersecting) { ballObs.disconnect();
+    const go = () => (logo.complete ? startBall() : logo.addEventListener("load", startBall));
+    if (window.THREE) go(); else { const s3 = document.createElement("script"); s3.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"; s3.onload = go; document.head.appendChild(s3); } } }, { rootMargin: "600px" });
+  ballObs.observe(orb);
+
+  // analytics: GoatCounter, only on the live site
+  const LIVE = location.hostname === "events.ambioncj.com";
+  function count(path, title) { try { if (LIVE && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "ev-" + path, title, event: true }); } catch (e) {} }
+  document.querySelectorAll("#faq-list details").forEach((d, i) => d.addEventListener("toggle", () => { if (d.open) count("faq-" + (i + 1), "FAQ: " + d.querySelector("summary").textContent); }));
+  const seen = new Set();
+  addEventListener("scroll", () => {
+    const pct = (scrollY + innerHeight) / document.documentElement.scrollHeight;
+    [25, 50, 75, 100].forEach(p => { if (pct >= p / 100 - .02 && !seen.has(p)) { seen.add(p); count("scroll-" + p, "Scrolled " + p + "%"); } });
+  }, { passive: true });
+  const secObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !seen.has(e.target.id)) { seen.add(e.target.id); count("saw-" + e.target.id, "Reached " + e.target.id); } }), { threshold: .4 });
+  ["work", "photos", "about", "faq", "book"].forEach(id => secObs.observe(document.getElementById(id)));
+  if (LIVE) {
+    window.goatcounter = { path: p => "events" + p };
+    const s = document.createElement("script"); s.async = true; s.src = "https://gc.zgo.at/count.js"; s.dataset.goatcounter = "https://ambioncj.goatcounter.com/count"; document.body.appendChild(s);
+  }
+}
+</script>
+</body>
+</html>

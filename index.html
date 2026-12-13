@@ -203,7 +203,7 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 <main id="top">
   <section class="hero" aria-label="Showreel">
     <div class="reel" id="reel">
-      <video id="reel-video" autoplay muted loop playsinline preload="auto" poster="assets/reel-poster.jpg" aria-label="Showreel: a backyard party, a formal party, a mirror room, a theme park"></video>
+      <video id="reel-video" autoplay muted loop playsinline preload="auto" aria-label="Showreel: a backyard party, a formal party, a mirror room, a theme park"></video>
         </div>
     <p class="where"><img src="assets/orb-96.png" alt="" width="20" height="20">Greater Seattle Area<span class="hide-s">, and wherever you're celebrating</span><span class="show-s"> and beyond</span></p>
     <h1>Your day, <span class="serif">on film.</span></h1>
@@ -310,9 +310,11 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
   // reel: landscape cut on wide screens, portrait cut on phones
   const rv = document.getElementById("reel-video");
   const tall = matchMedia("(max-aspect-ratio: 4/5)").matches;
-  if (tall) rv.poster = "assets/reel-poster-portrait.jpg";
+  rv.poster = tall ? "assets/reel-poster-portrait.jpg" : "assets/reel-poster.jpg";
   const saveData = navigator.connection && navigator.connection.saveData;
-  if (!saveData) rv.src = tall ? "assets/reel-portrait.mp4" : "assets/reel.mp4";
+  // start the reel once the page itself has loaded, so text, fonts and the poster get the connection first
+  const startReel = () => { if (!saveData) rv.src = tall ? "assets/reel-portrait.mp4" : "assets/reel.mp4"; };
+  if (document.readyState === "complete") startReel(); else addEventListener("load", startReel, { once: true });
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) { rv.removeAttribute("autoplay"); rv.pause(); }
 
   // booking links
