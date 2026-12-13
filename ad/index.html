@@ -151,6 +151,8 @@ h2 { margin: 0 0 12px; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.02; l
 .mail { margin-top: 18px; color: var(--soft); font-size: 15px; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 28px var(--padR) max(28px, env(safe-area-inset-bottom, 0px)) var(--padL); border-top: 1px solid #222226; font-size: 15px; color: var(--soft); }
 footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
+footer .legal { flex-basis: 100%; font-size: 13px; opacity: .7; }
+footer .legal a { color: inherit; }
 
 @media (max-width: 860px) {
   .feature, .about, .faq { grid-template-columns: minmax(0, 1fr); }
@@ -287,12 +289,13 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 <footer>
   <span>Christian Josh (CJ) Ambion, Greater Seattle Area</span>
   <nav><a href="https://www.instagram.com/ambioncj/" target="_blank" rel="noopener" data-goatcounter-click="ev-ig-profile-footer">Instagram</a><a href="https://ambioncj.com" data-goatcounter-click="ev-portfolio-footer">Portfolio</a><a href="mailto:cjambion@gmail.com" data-goatcounter-click="ev-cta-email-footer">Email</a></nav>
+  <small class="legal">© 2026 Christian Josh Ambion, dba ambioncj · <a href="https://ambioncj.com/privacy/">Privacy</a> · <a href="https://ambioncj.com/terms/">Terms</a></small>
 </footer>
 
 <script>
 {
   // Paste the Calendly / Google Calendar booking link here; until then every "Let's talk" falls back to email.
-  const BOOKING_URL = "";
+  const BOOKING_URL = "https://calendar.app.google/d4etnZ1LL7krq1Xm9";
   const IG = "https://www.instagram.com/p/";
   const films = [
     { id: "DZDQw9oONcc", img: "vlog-mar-apr", t: "The Vlog", s: "March & April 2026" },
