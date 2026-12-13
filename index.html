@@ -98,6 +98,17 @@ h2 { margin: 0 0 12px; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.02; l
 .strip { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(170px, 19vw, 240px); gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; scrollbar-width: thin; }
 .strip > * { scroll-snap-align: start; }
 
+/* photo sneak peek */
+.peek { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
+.peek .print { position: relative; justify-self: center; width: min(100%, 380px); padding: 14px 14px 56px; background: #F4F3EF; border-radius: 6px; transform: rotate(-3deg); box-shadow: 0 30px 60px -20px rgba(0,0,0,.7); }
+.peek .print img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 2px; }
+.peek .print figcaption { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; color: #141416; font-size: 22px; }
+.peek .tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; border: 1px solid #3A3A3F; font-size: 14px; color: #D9D9DD; margin: 0 0 18px; }
+.peek .tag i { width: 8px; height: 8px; border-radius: 50%; background: #fff; }
+.peek h2 { margin-bottom: 14px; }
+.peek p { margin: 0 0 14px; max-width: 48ch; color: #D0D0D4; }
+.peek .btns { margin-top: 22px; }
+
 /* about: house lights up */
 .paper { background: var(--paper); color: var(--ink); }
 .paper .lead { color: #55555B; }
@@ -166,6 +177,8 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
   .strip { margin-left: calc(-1 * var(--padL)); margin-right: calc(-1 * var(--padR)); padding-left: var(--padL); padding-right: var(--padR); scroll-padding-left: var(--padL); scrollbar-width: none; }
   .strip::-webkit-scrollbar { display: none; }
   .feature { gap: 20px; }
+  .peek { grid-template-columns: minmax(0, 1fr); }
+  .peek .print { width: 78%; }
   .feature .pair { max-width: none; width: 62vw; }
   .about img { max-width: none; aspect-ratio: 4/5; }
   .faq summary { font-size: 17px; padding: 18px 0; }
@@ -184,7 +197,7 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
 <body>
 <header class="bar" id="bar">
   <a class="brand" href="#top"><img src="assets/orb-96.png" alt="" width="26" height="26">ambioncj <span>events</span></a>
-  <nav aria-label="Sections"><a class="hide-s" href="#work">Work</a><a class="hide-s" href="#about">About</a><a class="hide-s" href="#faq">FAQ</a><a class="btn sm book-link" data-goatcounter-click="ev-cta-book-nav" href="#book">Let's talk</a></nav>
+  <nav aria-label="Sections"><a class="hide-s" href="#work">Work</a><a class="hide-s" href="#photos">Photos</a><a class="hide-s" href="#about">About</a><a class="hide-s" href="#faq">FAQ</a><a class="btn sm book-link" data-goatcounter-click="ev-cta-book-nav" href="#book">Let's talk</a></nav>
 </header>
 
 <main id="top">
@@ -218,6 +231,19 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     </div>
   </section>
 
+  <section class="band" id="photos" aria-labelledby="photos-h" style="padding-top:0">
+    <div class="wrap peek">
+      <figure class="print" style="margin:0"><picture><source srcset="assets/lens-portrait.webp" type="image/webp"><img src="assets/lens-portrait.jpg" alt="Portrait session overlooking downtown Seattle, shot by CJ" width="700" height="1050" loading="lazy"></picture><figcaption class="serif">shot by me, as Lens</figcaption></figure>
+      <div>
+        <p class="tag"><i aria-hidden="true"></i>Sneak peek</p>
+        <h2 id="photos-h" class="serif">Photos are coming back.</h2>
+        <p>Before the films, I shot portraits and events under the name Lens. I'm picking the camera back up for stills.</p>
+        <p>Want photos of your day too? Ask on your intro call.</p>
+        <div class="btns"><a class="btn ghost" data-goatcounter-click="ev-cta-photos" href="#book">Ask about photos</a></div>
+      </div>
+    </div>
+  </section>
+
   <section class="band paper" id="about" aria-labelledby="about-h">
     <div class="wrap about">
       <picture><source srcset="assets/cj-sunset.webp" type="image/webp"><img src="assets/cj-sunset.jpg" alt="CJ smiling in a black shirt and silver tie at sunset" width="900" height="1125" loading="lazy"></picture>
@@ -238,6 +264,7 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
         <details><summary>Where are you based? Do you travel?</summary><p>I'm in the Greater Seattle Area. I travel too: April and Tory's wedding was in Blanes, Spain.</p></details>
         <details><summary>How much does it cost?</summary><p>Every event is different, so there are no fixed packages. Tell me about your day on a free intro call and I'll put together a quote that fits.</p></details>
         <details><summary>What do I get at the end?</summary><p>A finished film of your day, usually 1 to 4 minutes, cut to music. You also get every bit of unedited footage in one package, including the full speeches, so nothing is lost.</p></details>
+        <details><summary>Do you take photos too?</summary><p>Photos are coming back. I shot portraits and events as Lens for years, and I'm bringing it back. Ask about adding photos on your intro call.</p></details>
         <details><summary>How do I book you?</summary><p>Pick a time for a free intro call below. We talk through the day, I send a quote and a contract, and your date is held once the contract is signed and the retainer is paid.</p></details>
       </div>
     </div>
@@ -361,7 +388,7 @@ footer nav { display: flex; gap: 18px; flex-wrap: wrap; }
     [25, 50, 75, 100].forEach(p => { if (pct >= p / 100 - .02 && !seen.has(p)) { seen.add(p); count("scroll-" + p, "Scrolled " + p + "%"); } });
   }, { passive: true });
   const secObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !seen.has(e.target.id)) { seen.add(e.target.id); count("saw-" + e.target.id, "Reached " + e.target.id); } }), { threshold: .4 });
-  ["work", "about", "faq", "book"].forEach(id => secObs.observe(document.getElementById(id)));
+  ["work", "photos", "about", "faq", "book"].forEach(id => secObs.observe(document.getElementById(id)));
   if (LIVE) {
     window.goatcounter = { path: p => "events" + p };
     const s = document.createElement("script"); s.async = true; s.src = "https://gc.zgo.at/count.js"; s.dataset.goatcounter = "https://ambioncj.goatcounter.com/count"; document.body.appendChild(s);

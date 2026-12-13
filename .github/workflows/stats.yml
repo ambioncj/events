@@ -23,11 +23,11 @@ jobs:
                   return 0
           films = ["april-tory","vlog-mar-apr","vlog-may","vlog-jun","vlog-jul","vlog-aug","postcards","toronto"]
           events = (["ev-cta-book-hero","ev-cta-book-nav","ev-cta-book-dock","ev-cta-book-final","ev-cta-email","ev-cta-email-footer",
-                     "ev-ig-profile-work","ev-ig-profile-footer","ev-portfolio-about","ev-portfolio-footer"]
+                     "ev-cta-photos","ev-ig-profile-work","ev-ig-profile-footer","ev-portfolio-about","ev-portfolio-footer"]
                     + ["ev-film-" + f for f in films]
-                    + ["ev-faq-%d" % i for i in range(1, 6)]
+                    + ["ev-faq-%d" % i for i in range(1, 7)]
                     + ["ev-scroll-%d" % p for p in (25, 50, 75, 100)]
-                    + ["ev-saw-" + s for s in ("work", "about", "faq", "book")]
+                    + ["ev-saw-" + s for s in ("work", "photos", "about", "faq", "book")]
                     + ["cta-events-vlog", "cta-events-footer"])
           row = {"date": (datetime.datetime.utcnow() - datetime.timedelta(hours=8)).date().isoformat(), "visits": n("events/")}
           row.update({e: n(e) for e in events})
